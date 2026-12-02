@@ -1,8 +1,8 @@
 # UsageSkill
 
-**Measured Codex usage in the final answer.** Local-first · Zero third-party Python dependencies · MIT.
+**Measured Codex and Claude Code usage in the final answer.** Local-first · Zero third-party Python dependencies · MIT.
 
-UsageSkill is an independent community skill for the official Codex application and CLI. It reads the selected local thread's recorded token telemetry and gives Codex a compact report to append to its final response. No Codex replacement, external account, API key, daemon, or paid service is required.
+UsageSkill is an independent community skill for the official Codex application and CLI, with a separate Claude Code candidate adapter. It reads the selected local thread's recorded token telemetry and gives Codex a compact report to append to its final response. No Codex replacement, external account, API key, daemon, or paid service is required.
 
 [Tiếng Việt](README.vi.md) · [Security](SECURITY.md) · [Technical notes](docs/MEASUREMENT.md)
 
@@ -23,7 +23,11 @@ Cache hit: 80% | Cache-write: UNAVAILABLE
 Source: thread_total_delta
 ```
 
-## Install
+## Claude Code support (candidate)
+
+Use the separate [Claude Code guide](docs/CLAUDE.md). From a reviewed checkout, run `py -3 install_claude.py install --automatic` on Windows or `python3 install_claude.py install --automatic` on macOS/Linux. Omit `--automatic` for manual invocation. The Claude adapter has 12 passing synthetic collector tests and a Linux installer smoke test; live host acceptance remains pending. Existing Codex installation is unchanged.
+
+## Install (Codex)
 
 Requirements: local Codex access to its recorded session files, a supported skill-discovery mechanism, and Python 3.10 or newer. Git is only needed for cloning; downloading the source archive is also possible.
 
