@@ -1,10 +1,14 @@
 # UsageSkill — Tiếng Việt
 
-**Đo usage thực tế và đưa báo cáo vào cuối tin nhắn Codex chính thống.** Không phải CodexManager, không cần API key, không chạy daemon, không cần dịch vụ bên ngoài.
+**Đo usage thực tế và đưa báo cáo vào cuối tin nhắn Codex chính thống và Claude Code.** Không phải CodexManager, không cần API key, không chạy daemon, không cần dịch vụ bên ngoài.
 
 V0.1.0 là bản candidate công khai. Đã chạy 15 unit test tổng hợp và smoke test cài/gỡ trên Linux; chưa nghiệm thu Codex Desktop thật trên Windows/macOS.
 
-## Cài đặt
+## Hỗ trợ Claude Code (candidate)
+
+Từ thư mục repo đã xem xét source, chạy `py -3 install_claude.py install --automatic` trên Windows hoặc `python3 install_claude.py install --automatic` trên macOS/Linux. Bỏ `--automatic` nếu chỉ muốn cài skill thủ công. Bản Claude riêng không thay đổi Codex; đã qua 12 test collector giả lập và smoke test cài/gỡ Linux, chưa nghiệm thu phiên Claude Code thực. Xem [hướng dẫn Claude Code](docs/CLAUDE.md) về cách đo, giới hạn và gỡ cài đặt.
+
+## Cài đặt Codex
 
 Cần Python 3.10+ và Git (hoặc tải ZIP source từ GitHub). Đọc source trước khi cài.
 
